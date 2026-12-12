@@ -2,8 +2,8 @@
 <!-- 👋 Intro Heading -->
 <!-- =============================== -->
 <h1 align="center">Hey there! I'm Harshal Jadhav <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<h3 align="center">🚀 Full Stack Developer (MERN) | 💻 2025 Graduate | 🌐 Freelance Developer</h3>
-<h3 align="center">Passionate about building scalable, real-time, and cloud-based web applications 🌍</h3>
+<h3 align="center">💻 Full-Stack Software Engineer @ i-Geni India | 📍 Mumbai</h3>
+<h3 align="center">MERN first, plus Java and Spring Boot. I build production systems end to end, from the schema to the server 🌍</h3>
 
 <!-- =============================== -->
 <!-- ✨ Divider -->
@@ -16,7 +16,7 @@
 <!-- 🧠 Typing Animation -->
 <!-- =============================== -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+(MERN);React+%7C+Node.js+%7C+MongoDB+%7C+Express;Building+Scalable+Web+Apps;Freelance+Full+Stack+Developer;Let's+Code+Something+Amazing!"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Engineer;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Java+%7C+Spring+Boot+%7C+PostgreSQL;Docker+%7C+AWS+%7C+Nginx+%7C+Linux;10%2B+production+apps+shipped"/>
 </p>
 
 <!-- =============================== -->
@@ -24,35 +24,62 @@
 <!-- =============================== -->
 ## 🚀 About Me
 
-🎓 **Computer Engineering Graduate (2025)** from Mumbai University  
-💡 Building **end-to-end MERN applications** with secure authentication & cloud deployment  
-🧠 Skilled in **React, Node.js, Express, MongoDB, and Tailwind CSS**  
-☁️ Deploying projects on **AWS, Vercel, and Render**  
-🧩 Focused on **clean architecture, scalability, and performance optimization**
+💼 **Software Engineer (Full-Stack)** at i-Geni India Technologies, Bhandup, Mumbai  
+🧩 Shipped **10+ production apps** across three companies, each one end to end  
+🧠 **MERN stack** first (React, Node.js, Express, MongoDB), plus **Java and Spring Boot** with PostgreSQL and MySQL  
+☁️ I deploy and run what I build: **Docker, Nginx, AWS, Google Cloud, Linux**  
+🤖 AI-assisted development with **Claude Code, GitHub Copilot and Codex**  
+🎓 **B.E. Computer Engineering (2025)**, Mumbai University
+
+---
+
+## 💼 Experience
+
+| Company | Role | When |
+| --- | --- | --- |
+| **i-Geni India Technologies**, Mumbai | Software Engineer (Full-Stack) | Apr 2026 – Present |
+| **ZeIndia Tech**, Mumbai | Junior Software Developer | Feb 2026 – Apr 2026 |
+| **Geni Technologies (UAE)**, Remote | Software Consultant | Dec 2025 – Feb 2026 |
 
 ---
 
 ## 🧠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,tailwind,aws,docker,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=js,java,python,nodejs,express,spring,fastapi,react,tailwind,html,css" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,docker,aws,gcp,nginx,linux,githubactions,vercel" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
 </p>
 
 ---
 
-## 🌟 Featured Projects  
+## 🏗️ What I've Built at Work
 
-### 🚌 [E-Transit](https://github.com/codesbyharsh/etransit)  
-> Real-time Bus Tracking System for schools and institutions.  
-> **Tech:** MERN, Python, Leaflet, WebSocket, Vercel, Render  
+- 🍕 **Order middleware** connecting four food-delivery apps to the in-store till (JSON webhooks ↔ XML/SOAP), live on **100+ stores** in Kenya and Nigeria
+- 🗂️ **Web-based SFTP client** to browse, upload and download files on any server from the browser, with one-click account provisioning over SSH and a full audit trail
+- 🧾 **HRMS and ERP integration** through a Spring Boot gateway, with UK payroll and a tax and benefits module built end to end
+- 🗄️ **Data migrations** to AWS: a 40 GB ERP plus 21 PostgreSQL databases (282 GB), verified record by record
+- 📦 **Credit-bureau engine** that processed **491,842 reports in 3 h 20 min** on one EC2 instance, for about $14
+- 🏢 **Multi-tenant SaaS** with role-based access modelled as data, OTP sign-up and an append-only audit log
+- 🏦 **Credit-risk platform** that reads a company's audited financials from PDF and rates the borrower on a 1–7 scale
 
-### 🛒 [ShopNexus](https://fabrico-client.vercel.app/)  
-> Full-Stack E-Commerce Platform with admin dashboard, live delivery tracking, and payment gateway.  
-> **Tech:** MERN, Razorpay, Cloudinary, OTP Auth, Leaflet  
+*These are client and company projects, so the code is private.*
 
-### 📚 [Online Library](https://github.com/codesbyharsh/elibrary)  
-> Digital Library Web App for browsing, reading & managing eBooks.  
-> **Tech:** React, Node.js, MongoDB, AWS S3  
+---
+
+## 🌟 Personal Projects
+
+### 🚌 [E-Transit](https://github.com/codesbyharsh/etransit)
+> Real-time bus tracking for schools and institutions, with live routes on a map.
+> **Tech:** MERN, GTFS, Leaflet, WebSocket, Vercel, Render
+
+### 🛒 [Fabrico](https://fabrico-client.vercel.app/)
+> Full-stack e-commerce platform with admin and delivery modules, live delivery tracking and payments.
+> **Tech:** MERN, Razorpay, Cloudinary, OTP Auth, Leaflet
+
+### 📚 [Online Library](https://github.com/codesbyharsh/elibrary)
+> Digital library for browsing and reading eBooks stored on AWS S3.
+> **Tech:** React, Node.js, MongoDB, AWS S3
 
 ---
 
@@ -60,7 +87,7 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=codesbyharsh&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=codesbyharsh&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com/?user=codesbyharsh&theme=tokyonight" />
 </p>
 
 <p align="center">
@@ -69,16 +96,7 @@
 
 ---
 
-## 🏆 Achievements  
-
-- 🚀 Delivered **5+ production-ready full-stack applications**  
-- ⚡ Built **real-time tracking** with Socket.io + Leaflet  
-- ☁️ Deployed multiple apps on **AWS, Vercel, Render**  
-- 💬 Collaborated with freelance clients for complete web solutions  
-
----
-
-## 🔗 Connect With Me  
+## 🔗 Connect With Me
 
 <p align="center">
   <a href="https://linkedin.com/in/codesbyharsh" target="_blank">
@@ -95,17 +113,7 @@
   </a>
 </p>
 
----
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=codesbyharsh&bg_color=1a1b26&color=58a6ff&line=bb9af7&point=7aa2f7&area=true&hide_border=true" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=codesbyharsh&theme=tokyonight&no-frame=false&margin-w=10" />
-</p>
+<p align="center"><b>Open to full-stack and backend roles in Mumbai.</b></p>
 
 ---
 
