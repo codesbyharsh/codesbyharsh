@@ -3,7 +3,7 @@
 <!-- =============================== -->
 <h1 align="center">Hey there! I'm Harshal Jadhav <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 <h3 align="center">💻 Full-Stack Software Engineer @ i-Geni India | 📍 Mumbai</h3>
-<h3 align="center">MERN first, plus Java and Spring Boot. I build production systems end to end, from the schema to the server 🌍</h3>
+<h3 align="center">Java / Spring Boot · Node.js / Express · React · PostgreSQL. I build production systems end to end, from the schema to the server 🌍</h3>
 
 <!-- =============================== -->
 <!-- ✨ Divider -->
@@ -16,7 +16,7 @@
 <!-- 🧠 Typing Animation -->
 <!-- =============================== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Engineer;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Java+%7C+Spring+Boot+%7C+PostgreSQL;Docker+%7C+AWS+%7C+Nginx+%7C+Linux;10%2B+production+apps+shipped"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Engineer;Java+%7C+Spring+Boot+%7C+PostgreSQL;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Docker+%7C+AWS+%7C+Nginx+%7C+Linux;10%2B+production+apps+shipped"/>
 </p>
 
 <!-- =============================== -->
@@ -26,7 +26,7 @@
 
 💼 **Software Engineer (Full-Stack)** at i-Geni India Technologies, Bhandup, Mumbai  
 🧩 Shipped **10+ production apps** across three companies, each one end to end  
-🧠 **MERN stack** first (React, Node.js, Express, MongoDB), plus **Java and Spring Boot** with PostgreSQL and MySQL  
+🧠 **Java / Spring Boot** and **Node.js / Express** backends, **React** front-ends, on PostgreSQL, MySQL and MongoDB  
 ☁️ I deploy and run what I build: **Docker, Nginx, AWS, Google Cloud, Linux**  
 🤖 AI-assisted development with **Claude Code, GitHub Copilot and Codex**  
 🎓 **B.E. Computer Engineering (2025)**, Mumbai University
