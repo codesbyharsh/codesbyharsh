@@ -59,7 +59,7 @@
 - 🗂️ **Web-based SFTP client** to browse, upload and download files on any server from the browser, with one-click account provisioning over SSH and a full audit trail
 - 🧾 **HRMS and ERP integration** through a Spring Boot gateway, with UK payroll and a tax and benefits module built end to end
 - 🗄️ **Data migrations** to AWS: a 40 GB ERP plus 21 PostgreSQL databases (282 GB), verified record by record
-- 📦 **Credit-bureau engine** that processed **491,842 reports in 3 h 20 min** on one EC2 instance, for about $14
+- 📦 **Credit-bureau engine** that processed **491,842 reports in 3 h 20 min** on one EC2 instance into 1,682 attributes per customer
 - 🏢 **Multi-tenant SaaS** with role-based access modelled as data, OTP sign-up and an append-only audit log
 - 🏦 **Credit-risk platform** that reads a company's audited financials from PDF and rates the borrower on a 1–7 scale
 
