@@ -16,7 +16,7 @@
 <!-- 🧠 Typing Animation -->
 <!-- =============================== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Engineer;Java+%7C+Spring+Boot+%7C+PostgreSQL;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Docker+%7C+AWS+%7C+Nginx+%7C+Linux;10%2B+production+apps+shipped"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Software+Engineer+%7C+Full-Stack+%7C+Backend;Java+%7C+Spring+Boot+%7C+Node.js+%7C+Express;React+%7C+PostgreSQL+%7C+MySQL+%7C+MongoDB;Docker+%7C+AWS+%7C+GCP+%7C+Nginx+%7C+Linux;10%2B+production+apps+shipped"/>
 </p>
 
 <!-- =============================== -->
@@ -71,11 +71,11 @@
 
 ### 🚌 [E-Transit](https://github.com/codesbyharsh/etransit)
 > Real-time bus tracking for schools and institutions, with live routes on a map.
-> **Tech:** MERN, GTFS, Leaflet, WebSocket, Vercel, Render
+> **Tech:** React, Node.js, Express, MongoDB, Python, GTFS, Leaflet, Vercel, Render
 
 ### 🛒 [Fabrico](https://fabrico-client.vercel.app/)
 > Full-stack e-commerce platform with admin and delivery modules, live delivery tracking and payments.
-> **Tech:** MERN, Razorpay, Cloudinary, OTP Auth, Leaflet
+> **Tech:** React, Node.js, Express, MongoDB, Razorpay, Cloudinary, OTP auth, Leaflet
 
 ### 📚 [Online Library](https://github.com/codesbyharsh/elibrary)
 > Digital library for browsing and reading eBooks stored on AWS S3.
