@@ -39,7 +39,7 @@
 | --- | --- | --- |
 | **i-Geni India Technologies**, Mumbai | Software Engineer (Full-Stack) | Apr 2026 – Present |
 | **ZeIndia Tech**, Mumbai | Junior Software Developer | Feb 2026 – Apr 2026 |
-| **Geni Technologies (UAE)**, Remote | Software Consultant | Dec 2025 – Feb 2026 |
+| **Geni Technologies (UAE)**, Remote | Software Development Consultant | Dec 2025 – Feb 2026 |
 
 ---
 
