@@ -2,7 +2,7 @@
 <!-- 👋 Intro Heading -->
 <!-- =============================== -->
 <h1 align="center">Hey there! I'm Harshal Jadhav <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<h3 align="center">💻 Full-Stack Software Engineer @ i-Geni India | 📍 Mumbai</h3>
+<h3 align="center">💻 Full Stack Software Developer @ i-Geni India | 📍 Mumbai</h3>
 <h3 align="center">Java / Spring Boot · Node.js / Express · React · PostgreSQL. I build production systems end to end, from the schema to the server 🌍</h3>
 
 <!-- =============================== -->
@@ -16,7 +16,7 @@
 <!-- 🧠 Typing Animation -->
 <!-- =============================== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Software+Engineer+%7C+Full-Stack+%7C+Backend;Java+%7C+Spring+Boot+%7C+Node.js+%7C+Express;React+%7C+PostgreSQL+%7C+MySQL+%7C+MongoDB;Docker+%7C+AWS+%7C+GCP+%7C+Nginx+%7C+Linux;10%2B+production+apps+shipped"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full+Stack+Software+Developer;Java+%7C+Spring+Boot+%7C+Node.js+%7C+Express;React+%7C+PostgreSQL+%7C+MySQL+%7C+MongoDB;Docker+%7C+AWS+%7C+GCP+%7C+Nginx+%7C+Linux;10%2B+production+apps+shipped"/>
 </p>
 
 <!-- =============================== -->
