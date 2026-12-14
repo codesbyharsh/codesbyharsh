@@ -24,7 +24,7 @@
 <!-- =============================== -->
 ## 🚀 About Me
 
-💼 **Software Engineer (Full-Stack)** at i-Geni India Technologies, Bhandup, Mumbai  
+💼 **Full Stack Software Developer** at i-Geni India Technologies, Bhandup, Mumbai  
 🧩 Shipped **10+ production apps** across three companies, each one end to end  
 🧠 **Java / Spring Boot** and **Node.js / Express** backends, **React** front-ends, on PostgreSQL, MySQL and MongoDB  
 ☁️ I deploy and run what I build: **Docker, Nginx, AWS, Google Cloud, Linux**  
@@ -37,7 +37,7 @@
 
 | Company | Role | When |
 | --- | --- | --- |
-| **i-Geni India Technologies**, Mumbai | Software Engineer (Full-Stack) | Apr 2026 – Present |
+| **i-Geni India Technologies**, Mumbai | Full Stack Software Developer | Apr 2026 – Present |
 | **ZeIndia Tech**, Mumbai | Junior Software Developer | Feb 2026 – Apr 2026 |
 | **Geni Technologies (UAE)**, Remote | Software Development Consultant | Dec 2025 – Feb 2026 |
 
